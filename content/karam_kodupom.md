@@ -17,6 +17,17 @@ Here we post the activies that we do every month. If you would also like to cont
 
 # 2026
 
+### December
+
+<ul>
+  <li>
+    ₹2,520 to <a href="https://haqfoundation.co/">Haq Foundation</a>, helping girls in Afghanistan continue their education through scholarships, counselling and pathways to study abroad.
+  </li>
+  <li>
+    ₹5,000 to <a href="https://pages.razorpay.com/build-girls-toilets">SOVO Foundation</a> to build girls' toilets in rural schools.
+  </li>
+</ul>
+
 ### November
 
 <ul>
