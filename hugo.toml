@@ -74,6 +74,12 @@ name = "Free Therapy for Men"
 url = "/mens_mental_health"
 weight = 9
 
+[[languages.en.menu.main]]
+identifier = "the giving pledge"
+name = "The Giving Pledge"
+url = "/the_giving_pledge"
+weight = 10
+
 [markup.goldmark.renderer]
 unsafe = true
 
