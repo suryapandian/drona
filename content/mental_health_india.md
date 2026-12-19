@@ -1,19 +1,20 @@
 +++
-title = "November - Men's Mental Health Month"
-seo_title = "Free Therapy for Men - Men's Mental Health Month - Drona Academy"
-description = "This November, Drona Academy Sivakasi is offering men 6 free therapy sessions for Men's Mental Health Month. Register your interest in a few minutes, confidentially."
+title = "Free Therapy"
+seo_title = "Free Therapy - Drona Academy"
+description = "Drona Academy Sivakasi is offering 6 free therapy sessions to anyone who would like to talk to a professional. Register your interest in a few minutes, confidentially."
 date = 2026-11-08T00:00:00+05:30
 draft = false
+aliases = ["/mens_mental_health"]
 +++
 
 ## It's okay to not be okay
 
-Men are often told to "be strong", "adjust", and "not cry like a girl". Many of us grow up believing that asking for help is a sign of weakness. It isn't. Carrying the pressure of work, money, family and expectations all alone is what wears us down.
+Many of us are told to "be strong" and "adjust", and grow up believing that asking for help is a sign of weakness. It isn't. Carrying the pressure of work, money, family and expectations all alone is what wears us down.
 
-This November, for **Men's Mental Health Month**, we are offering **6 free therapy sessions** to men who would like to talk to a professional. No judgement, no lectures, just a space to be heard.
+We are offering **6 free therapy sessions** to anyone who would like to talk to a professional. No judgement, no lectures, just a space to be heard.
 
 ## Who can register
-- Any man aged 18 or above
+- Anyone aged 18 or above
 - You don't need to be "in crisis" to talk to someone. Stress, low mood, relationship troubles, or simply feeling stuck are all good reasons.
 
 ## How it works
@@ -80,6 +81,7 @@ This November, for **Men's Mental Health Month**, we are offering **6 free thera
     <select class="mmh-input" id="pronouns" name="pronouns">
       <option value="">-- Choose --</option>
       <option value="he/him">He/Him</option>
+      <option value="she/her">She/Her</option>
       <option value="they/them">They/Them</option>
       <option value="prefer-not-to-say">Prefer not to say</option>
     </select>
