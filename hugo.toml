@@ -42,6 +42,7 @@ weight = 3
 identifier = "competitions"
 name = "Competitions"
 url = "/competitions"
+parent = "blessings"
 weight = 4
 
 [[languages.en.menu.main]]
@@ -63,22 +64,30 @@ url = "/contact_us"
 weight = 7
 
 [[languages.en.menu.main]]
+identifier = "blessings"
+name = "Blessings"
+weight = 8
+
+[[languages.en.menu.main]]
 identifier = "eco friendly bags"
 name = "Nandana Bags"
 url = "/eco_friendly_bags"
-weight = 8
+parent = "blessings"
+weight = 1
 
 [[languages.en.menu.main]]
 identifier = "mens mental health"
 name = "Free Therapy"
 url = "/mental_health_india"
-weight = 9
+parent = "blessings"
+weight = 2
 
 [[languages.en.menu.main]]
 identifier = "the giving pledge"
 name = "The Giving Pledge"
 url = "/the_giving_pledge"
-weight = 10
+parent = "blessings"
+weight = 3
 
 [markup.goldmark.renderer]
 unsafe = true
