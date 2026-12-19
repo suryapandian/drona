@@ -74,7 +74,10 @@ If you would like to contact us, reach out at <a href="mailto:dropofinspiration@
   // Add new donations here. `amount` is in rupees.
   var PLEDGE = 759727;
   var DONATIONS = [
-    { month: "November 2026", cause: "Red Brigade Lucknow", url: "https://redbrigade-lucknow.org/", amount: 12000 }
+    { month: "November 2026", cause: "Red Brigade Lucknow", url: "https://redbrigade-lucknow.org/", amount: 12000 },
+    { month: "December 2026", cause: "Haq Foundation", url: "https://haqfoundation.co/", amount: 2520 },
+    { month: "December 2026", cause: "SOVO Foundation", url: "https://pages.razorpay.com/build-girls-toilets", amount: 5000 },
+    { month: "December 2026", cause: "Shelter Trust", url: "https://milaap.org/fundraisers/help-shelter-trust-dm-1", amount: 2300 }
   ];
 
   var root = document.getElementById("gp-viz");

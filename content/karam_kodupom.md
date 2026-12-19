@@ -26,6 +26,9 @@ Here we post the activies that we do every month. If you would also like to cont
   <li>
     ₹5,000 to <a href="https://pages.razorpay.com/build-girls-toilets">SOVO Foundation</a> to build girls' toilets in rural schools.
   </li>
+  <li>
+    ₹2,300 to <a href="https://milaap.org/fundraisers/help-shelter-trust-dm-1">Shelter Trust</a> in Chennai, providing medical care, nutritious food and education for 35 HIV-positive children.
+  </li>
 </ul>
 
 ### November
