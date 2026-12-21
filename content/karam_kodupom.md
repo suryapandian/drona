@@ -29,6 +29,15 @@ Here we post the activies that we do every month. If you would also like to cont
   <li>
     ₹2,300 to <a href="https://milaap.org/fundraisers/help-shelter-trust-dm-1">Shelter Trust</a> in Chennai, providing medical care, nutritious food and education for 35 HIV-positive children.
   </li>
+  <li>
+    ₹8,000 towards the semester fees of Sivesh, son of Sumathi Akka.
+  </li>
+  <li>
+    ₹1,000 to the Tirumangalam child home.
+  </li>
+  <li>
+    ₹5,000 towards an operation for Mariammal in Madurai, whose need was brought to our attention by one of our students.
+  </li>
 </ul>
 
 ### November
