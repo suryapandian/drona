@@ -38,7 +38,29 @@ Here we post the activies that we do every month. If you would also like to cont
   <li>
     ₹5,000 towards an operation for Mariammal in Madurai, whose need was brought to our attention by one of our students.
   </li>
+  <li>
+    ₹4,972 worth of groceries (rice, atta, dals, urad, spices and other kitchen staples) for the children at Paavai Foundation Children Home in Thirunagar, Tiruchirappalli. The provisions were bought from a local store and handed over to the home in person.
+  </li>
 </ul>
+
+<div style="width: 100%; overflow: hidden;">
+  <div style="width: 50%; float: left;">
+    <img src="/images/paavai1.jpeg" width="100%" style="padding: 2%;"></img>
+  </div>
+  <div style="width: 50%; float: right;">
+    <img src="/images/paavai2.jpeg" width="100%" style="padding: 2%;"></img>
+  </div>
+</div>
+
+<div style="width: 100%; overflow: hidden;">
+  <div style="width: 50%; float: left;">
+    <img src="/images/paavai3.jpeg" width="100%" style="padding: 2%;"></img>
+  </div>
+  <div style="width: 50%; float: right;">
+    <img src="/images/paavai4.jpeg" width="100%" style="padding: 2%;"></img>
+  </div>
+</div>
+</br>
 
 ### November
 
